@@ -1,0 +1,6 @@
+torch
+transformers
+Pillow
+spacy
+language-tool-python
+tk
